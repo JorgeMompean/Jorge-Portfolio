@@ -26,3 +26,12 @@ p {
     /* Prevent text ophans (single words on last time) */
     text-wrap: pretty;
 }
+
+/* Variables */
+:root {
+    /* Breakpoints */
+    --mobile-landscape: 480px;  /* Resolución de un movil tumbado */
+    --tablet: 768px;            /* Resolución tablet vertical */
+    --tablet-landscape: 992px;  /* Resolución tablet horizontal */
+    --desktop: 1200px;          /* Resolución escritorio */
+  }
