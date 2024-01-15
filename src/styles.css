@@ -23,7 +23,7 @@ h4 {
 }
 
 p {
-    /* Prevent text ophans (single words on last time) */
+    /* Prevent text orphans (single words on last time) */
     text-wrap: pretty;
 }
 
