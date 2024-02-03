@@ -8,8 +8,7 @@
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
 <router-outlet>
-  <button (click)="switchLanguage('en')">English</button>
-  <button (click)="switchLanguage('es')">Español</button>
-  <span>{{ 'GREETING' | translate }}</span>
-
+  <button (click)="switchLanguage('en'); toggleClassTranlate()">English</button>
+  <button (click)="switchLanguage('es'); toggleClassTranlate()">Español</button>
+  <span [class.es]="addClassTrans" class="bienvenido">{{ 'GREETING' | translate }}</span>
 </router-outlet>

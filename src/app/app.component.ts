@@ -19,4 +19,9 @@ export class AppComponent {
       console.error('Error al cambiar el idioma:', error);
     }
   }
+
+  addClassTrans = false;
+  toggleClassTranlate(){
+    this.addClassTrans = !this.addClassTrans;
+  }
 }
