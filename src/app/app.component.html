@@ -1,6 +1,18 @@
 
 <router-outlet>
-  <button (click)="switchLanguage('en'); toggleClassTranlate()">English</button>
-  <button (click)="switchLanguage('es'); toggleClassTranlate()">Español</button>
+  <div class="change-language">
+    <div class="es">
+      <button (click)="switchLanguage('es'); toggleClassTranlate()">
+        <span>ES</span>
+        <img src="../assets/images/CircleFlagsEs.png" alt="Spanish flag">
+      </button>
+    </div>
+    <div class="en">
+      <button (click)="switchLanguage('en'); toggleClassTranlate()">
+        <span>EN</span>
+        <img src="../assets/images/CircleFlagsEn.png" alt="English flag">
+      </button>
+    </div>
+  </div>
   <!-- <span [class.es]="addClassTrans" class="bienvenido">{{ 'GREETING' | translate }}</span> -->
 </router-outlet>
