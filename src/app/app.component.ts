@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { TranslateService } from '@ngx-translate/core';
-import { TranslationService } from './translation.service';
+import { TranslationService } from './services/translation.service';
+import { SharedService } from './services/shared.service';
 
 @Component({
   selector: 'app-root',
@@ -10,8 +10,14 @@ import { TranslationService } from './translation.service';
 export class AppComponent {
   title = 'Jorge-Portfolio';
 
-  // Necessary for translations
-  constructor(private translationService: TranslationService) {}
+  constructor(
+    // Required for translations
+    private translationService: TranslationService,
+    // Required for shared functions
+    private sharedService: SharedService
+  ) {}
+
+  // Required for translations, change the text between the json
   switchLanguage(language: string): void {
     try {
       this.translationService.switchLanguage(language);
@@ -20,8 +26,8 @@ export class AppComponent {
     }
   }
 
-  addClassTrans = false;
+  // Add class 'es' for styles between transitions - comes from shared.service.ts
   toggleClassTranlate(){
-    this.addClassTrans = !this.addClassTrans;
+    this.sharedService.toggleClassTranslate();
   }
 }

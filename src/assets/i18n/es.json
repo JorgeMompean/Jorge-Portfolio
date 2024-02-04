@@ -1,3 +1,6 @@
 {
-    "GREETING": "Bienvenido"
+    "aboutMe": "Acerca de mí",
+    "resume": "Currículum",
+    "projects": "Proyectos",
+    "skills": "Habilidades"
 }
