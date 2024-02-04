@@ -1,14 +1,6 @@
 
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content above * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced. * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * End of Placeholder * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-
 <router-outlet>
   <button (click)="switchLanguage('en'); toggleClassTranlate()">English</button>
   <button (click)="switchLanguage('es'); toggleClassTranlate()">Español</button>
-  <span [class.es]="addClassTrans" class="bienvenido">{{ 'GREETING' | translate }}</span>
+  <!-- <span [class.es]="addClassTrans" class="bienvenido">{{ 'GREETING' | translate }}</span> -->
 </router-outlet>
