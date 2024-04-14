@@ -1,0 +1,9 @@
+router-outlet{
+    display: flex;
+    justify-content: space-between; 
+}
+ul{
+    padding: 0;
+    list-style: none;
+    display: flex;
+}

@@ -1,5 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
 
+/* Primary font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 * {
     /* Include padding and border in size calculation */
     box-sizing: border-box;
@@ -7,11 +10,17 @@
     position: relative;
     /* Prevent grid and flex items from spilling out of their container */
     min-width: 0;
+    /* Primary font */
+    font-family: "Poppins", sans-serif;
 }
 
 body {
     /* Ensue that the body fills the entire viewport */
     min-height: 100dvh;
+    max-width: var(--desktop);
+    margin: 0 auto;
+    padding: 0 15px;
+    
 }
 
 h1,
@@ -25,13 +34,15 @@ h4 {
 p {
     /* Prevent text orphans (single words on last time) */
     text-wrap: pretty;
+    /* Withouh initial margin */
+    margin: 0;
 }
 
 /* Variables */
 :root {
     /* Breakpoints */
-    --mobile-landscape: 480px;  /* Resolución de un movil tumbado */
-    --tablet: 768px;            /* Resolución tablet vertical */
-    --tablet-landscape: 992px;  /* Resolución tablet horizontal */
-    --desktop: 1200px;          /* Resolución escritorio */
+    --mobile-landscape: 480px;
+    --tablet: 768px;
+    --tablet-landscape: 992px;
+    --desktop: 1200px;    
   }
