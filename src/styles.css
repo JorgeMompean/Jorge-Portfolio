@@ -37,6 +37,10 @@ p {
     margin: 0;
 }
 
+.subrayado{
+    font-weight: bold;
+}
+
 /* Variables */
 :root {
     /* Breakpoints */
@@ -44,4 +48,4 @@ p {
     --tablet: 768px;
     --tablet-landscape: 992px;
     --desktop: 1200px;    
-  }
+}

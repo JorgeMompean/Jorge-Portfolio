@@ -14,6 +14,22 @@ export class HeaderComponent implements OnInit {
   ) { }
 
   ngOnInit(): void {
+    const navIcon = document.querySelector('#nav-icon1') as HTMLElement;
+    const navMenu = document.querySelector('#nav-menu') as HTMLElement;
+
+    document.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement;
+      if (!target.matches('#nav-icon1')) {
+        navIcon.classList.remove('open');
+        navMenu.classList.remove('open');
+      }
+    });
+
+    navIcon.addEventListener('click', (event) => {
+      event.stopPropagation(); // Evitar que el clic se propague al documento
+      navIcon.classList.toggle('open');
+      navMenu.classList.toggle('open');
+    });
   }
 
 }
