@@ -48,4 +48,9 @@ p {
     --tablet: 768px;
     --tablet-landscape: 992px;
     --desktop: 1200px;    
+    /* Colors */
+    --primary-color: #2adb55;
+    --secondary-color: #134e22;
+    --white-color: #fff;
+    --black-color: #000;
 }
