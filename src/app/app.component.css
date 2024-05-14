@@ -1,16 +1,19 @@
 router-outlet {
     position: absolute;
     width: 100%;
-    z-index: 1;
     .dark-language{
         display: flex;
         align-items: flex-start;
+        justify-content: flex-end;
         @media screen and (min-width: 768px) {
-            margin: 15px 0;
+            margin: 20px 0;
             justify-content: space-between;
         }
         .language-switcher{
             margin-left: 15px;
+            @media screen and (min-width: 768px) {
+                margin-left: 0;
+            }
         }
         /* Language Switcher */
         .language-switcher, .change-mode {
@@ -19,6 +22,11 @@ router-outlet {
             display: inline-block;
             width: 50px; /* calc(#{$height} * 2) */
             height: 25px; /* $height; */
+            z-index: 2;
+            @media screen and (min-width: 768px) {
+                width: 56px; /* calc(#{$height} * 2) */
+                height: 28px; /* $height; */
+            }
         
             /* Closing Animation */
             -webkit-transition: transform 0.17s cubic-bezier(0.26, 0.48, 0.08, 0.9);;
@@ -40,17 +48,26 @@ router-outlet {
                 position: absolute;
                 font-size: 10px; /* #{$height / 2.5}; */
                 top: 5px; /* #{$height / 4} -1.25; */
-                color: #fff;
-                mix-blend-mode: difference;
+                @media screen and (min-width: 768px) {
+                    font-size: 11.2px; /* #{$height / 2.5}; */
+                    top: 5.75px; /* #{$height / 4} -1.25; */
+                }
+                color: var(--white-color);
             }
             .select-es {
-                left: 7.1px; /* #{$height / 3.5}; */
+                left: 8px; /* #{$height / 3.5}; */
             }
             .select-en {
-                right: 6.25px; /* #{$height / 4}; */
+                right: 7px; /* #{$height / 4}; */
             }
             .select-light {
-                left: 6px; 
+                left: 5px; 
+                @media screen and (min-width: 768px) {
+                    left: 6px; 
+                }
+                svg{
+                    filter: invert(1);
+                }   
             }
             .select-dark {
                 right: 5px;
@@ -58,9 +75,6 @@ router-outlet {
             .select-light, .select-dark {
                 width: 15px;
                 height: 15px;    
-                svg{
-                    filter: invert(1);
-                }    
             }
         }
 
@@ -72,8 +86,7 @@ router-outlet {
             left: 0;
             right: 0;
             bottom: 0;
-            background-color: rgba(201, 202, 205, 0.6);
-            /* box-shadow: 0 3px 64px rgba(201, 202, 205, 0.1); */
+            background-color: rgba(42, 219, 85, 0.6);
             -webkit-transition: 0.4s;
             transition: 0.4s;
         }
@@ -85,15 +98,20 @@ router-outlet {
             width: 25px; /* $height; */
             left: 0;
             bottom: 0;
-            background-color: rgba(0, 0, 0, 0.7);
-            /* box-shadow: 0 3px 64px rgba(201, 202, 205, 0.16); */
+            background-color: var(--black-color);
+            opacity: 0.7;
             -webkit-transition: 0.4s;
             transition: 0.4s;
         }
+        @media screen and (min-width: 768px) {
+            .slider:before {
+                height: 28px; /* $height; */
+                width: 28px; /* $height; */
+            }
+        }
         
         input:checked + .slider {
-            background-color: rgba(201, 202, 205, 0.6);
-            
+            background-color: rgba(42, 219, 85, 0.6); 
         }
         
         input:focus + .slider {
@@ -104,6 +122,13 @@ router-outlet {
             -webkit-transform: translateX(25px); /* $height; */
             -ms-transform: translateX(25px); /* $height; */
             transform: translateX(25px); /* $height; */
+        }
+        @media screen and (min-width: 768px) {
+            input:checked + .slider:before {
+                -webkit-transform: translateX(28px); /* $height; */
+                -ms-transform: translateX(28px); /* $height; */
+                transform: translateX(28px); /* $height; */
+            }
         }
         
         /* Rounded sliders */
