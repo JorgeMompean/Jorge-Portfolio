@@ -1,21 +1,23 @@
 
 <router-outlet>
-  <select name="mode" class="change-mode">
-    <option value="dark" class="dark-mode">
-      <span>Dark mode</span>
-    </option>
-    <option value="light" class="light-mode">
-      <span>Light mode</span>
-    </option>
-  </select>
-  <select name="language" class="change-language" (change)="switchLanguage($event)">  
-    <option value="es" class="es">
-      <img src="../assets/images/CircleFlagsEs.png" alt="Spanish flag">
-      <span>Español</span>
-    </option>
-    <option value="en" class="en">
-      <img src="../assets/images/CircleFlagsEn.png" alt="English flag">
-      <span>English</span>
-    </option>
-  </select>
+  <div class="dark-language">
+    <select name="mode" class="change-mode">
+      <option value="dark" class="dark-mode">
+        <span>Dark mode</span>
+      </option>
+      <option value="light" class="light-mode">
+        <span>Light mode</span>
+      </option>
+    </select>
+    <select name="language" class="change-language" (change)="switchLanguage($event)">  
+      <option value="es" class="es">
+        <img src="../assets/images/CircleFlagsEs.png" alt="Spanish flag">
+        <span>Español</span>
+      </option>
+      <option value="en" class="en">
+        <img src="../assets/images/CircleFlagsEn.png" alt="English flag">
+        <span>English</span>
+      </option>
+    </select>
+  </div>
 </router-outlet>
