@@ -1,4 +1,7 @@
 header{
+    position: fixed;
+    right: 15px;
+    z-index: 1;
     nav {
         opacity: 0;
         visibility: hidden;
@@ -29,6 +32,7 @@ header{
         margin: -15px;
     }
     @media screen and (min-width:768px) {
+        position: relative;
         nav{
             opacity: 1;
             visibility: visible;
