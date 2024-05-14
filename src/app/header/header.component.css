@@ -15,6 +15,7 @@ header{
     nav.open {
         opacity: 1;
         visibility: visible;
+        width: 155px;
         height: auto;
         min-height: 100dvh;
         display: flex;
@@ -26,7 +27,7 @@ header{
         background-color: rgba(220, 220, 220, 0.7);
         padding: 15px;
         margin: -15px;
-    }    
+    }
     @media screen and (min-width:768px) {
         nav{
             opacity: 1;
@@ -37,6 +38,7 @@ header{
             justify-content: center;
         }
     }
+
     #nav-icon1 {
         margin-top: 4px;
         @media screen and (min-width: 768px) {
@@ -76,19 +78,15 @@ header{
         -o-transition: .25s ease-in-out;
         transition: .25s ease-in-out;
     }
-      
     #nav-icon1 span:nth-child(1) {
         top: 0px;
     }
-      
     #nav-icon1 span:nth-child(2) {
         top: 12px;
     }
-      
     #nav-icon1 span:nth-child(3) {
         top: 24px;
     }
-      
     #nav-icon1.open {
         transform: translate(-150px);
         span:nth-child(1) {
@@ -99,12 +97,10 @@ header{
             transform: rotate(135deg);
         }
     }
-      
     #nav-icon1.open span:nth-child(2) {
         opacity: 0;
         left: -30px;
     }
-      
     #nav-icon1.open span:nth-child(3) {
         top: 12px;
         -webkit-transform: rotate(-135deg);
