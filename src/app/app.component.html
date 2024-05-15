@@ -1,5 +1,5 @@
 
-<router-outlet>
+<router-outlet id="router">
   <div class="dark-language" id="dark-language">
     <label class="change-mode" for="slider-mode">
       <input type="checkbox" id="slider-mode" (change)="toggleMode()">
@@ -17,5 +17,8 @@
       <span class="select-es">ES</span>
       <span class="select-en">EN</span>
     </label>
+  </div>
+  <div class="or-spacer">
+    <div class="mask"></div>
   </div>
 </router-outlet>
