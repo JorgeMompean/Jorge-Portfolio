@@ -4,5 +4,7 @@
     "resume": "Currículum",
     "projects": "Proyectos",
     "skills": "Habilidades",
-    "sub-title": "Ingeniero Multimedia y <span class='subrayado'>programador web front-end</span> con más de <span class='subrayado'>2 años de experiencia profesional</span> en el <span class='subrayado'>desarrollo</span> y <span class='subrayado'>creación</span> de <span class='subrayado'>aplicaciones web móviles.</span>"
+    "sub-title": "Ingeniero Multimedia y <span class='subrayado'>programador web front-end</span> con más de <span class='subrayado'>2 años de experiencia profesional</span> en el <span class='subrayado'>desarrollo</span> y <span class='subrayado'>creación</span> de <span class='subrayado'>aplicaciones web móviles.</span>",
+    "aboutMe-text-1": "Estudié Ingeniería Multimedia en la <span class='subrayado'>Universidad de Alicante (España)</span>, lo cual me otorgó todos los conocimientos para emprender mi viaje al desarrollo web. Poseo actualmente competencia en diversas tecnologías como <span class='subrayado'>HTML</span>, <span class='subrayado'>CSS</span>, <span class='subrayado'>Sass</span>, <span class='subrayado'>JavaScript</span>, <span class='subrayado'>TypeScript</span>, en algún framework como <span class='subrayado'>Angular</span> y en gestores de contenido como <span class='subrayado'>Drupal</span> y <span class='subrayado'>Wordpress</span>.",
+    "aboutMe-text-2": "Me considero un <span class='subrayado'>profesional altamente motivado y orientado a los detalles</span>, comprometido con estar al tanto de las últimas tendencias y mejores prácticas del sector. <span class='subrayado'>Busco constantemente nuevos desafíos y oportunidades para expandir mis habilidades y conocimientos.</span>"  
 }
