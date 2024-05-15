@@ -2,6 +2,7 @@ import { Component, HostBinding, Inject } from '@angular/core';
 import { TranslationService } from './services/translation.service';
 import { SharedService } from './services/shared.service';
 import { DOCUMENT } from '@angular/common';
+import { ScrollService } from './services/scroll.service';
 
 @Component({
   selector: 'app-root',
@@ -17,8 +18,10 @@ export class AppComponent {
     private translationService: TranslationService,
     // Required for shared functions
     private sharedService: SharedService,
-
-    @Inject(DOCUMENT) private document: Document
+    // Buscamos en el dom
+    @Inject(DOCUMENT) private document: Document,
+    // Manejamos el scroll
+    private scrollService: ScrollService
   ) {}
 
   // Required for translations, change the text between the json
@@ -48,20 +51,17 @@ export class AppComponent {
     }
   }
 
-  ngOnInit(){
-     // Obtener el elemento del encabezado
-     const meterClaseScroll = document.getElementById('dark-language');
-     // Agregar un listener al evento de scroll
-     window.addEventListener('scroll', () => {
-       // Verificar si el usuario ha hecho scroll más allá de un cierto umbral
-       if (window.scrollY > 20) { // Cambia 100 por el valor que prefieras
-         // Si ha hecho scroll, agregar la clase 'scrolled' al encabezado
-         meterClaseScroll?.classList.add('scrolled');
-       } else {
-         // Si no ha hecho scroll suficiente, eliminar la clase 'scrolled' del encabezado
-         meterClaseScroll?.classList.remove('scrolled');
-       }
-     });
+  ngOnInit(): void{
+    // Manejamos el scroll
+    this.scrollService.onScroll();
+    this.scrollService.getScrollObservable().subscribe((scrolled) => {
+      const meterClaseScroll = document.getElementById('router');
+      if (scrolled) {
+        meterClaseScroll?.classList.add('scrolled');
+      } else {
+        meterClaseScroll?.classList.remove('scrolled');
+      }
+    });
   }
 
 }
