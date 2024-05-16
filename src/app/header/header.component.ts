@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { SharedService } from '../services/shared.service';
+import { ScrollService } from '../services/scroll.service';
 
 @Component({
   selector: 'app-header',
@@ -10,10 +11,15 @@ export class HeaderComponent implements OnInit {
 
   constructor(
     // Comes from shared.service.ts so it works in the header.component.html line 3-6, addClass
-    public sharedService: SharedService
+    public sharedService: SharedService,
+    private scrollService: ScrollService
   ) { }
 
+  currentSection: string = 'home';
+  scrolled: boolean = false;
+
   ngOnInit(): void {
+    /* --- Manejo de menú hamburguesa --- */
     const navIcon = document.querySelector('#nav-icon1') as HTMLElement;
     const navMenu = document.querySelector('#nav-menu') as HTMLElement;
 
@@ -23,7 +29,6 @@ export class HeaderComponent implements OnInit {
         navMenu.classList.remove('open');
       }
     }
-    
     document.addEventListener('click', (event) => {
       const target = event.target as HTMLElement;
       if (window.innerWidth <= 768 && !target.matches('#nav-icon1')) {
@@ -44,6 +49,15 @@ export class HeaderComponent implements OnInit {
     
     // Inicializa el estado del menú en función del tamaño actual de la ventana
     updateMenuState();
+
+    /* --- Manejo scroll para hover del menú --- */
+    this.scrollService.getSectionObservable().subscribe(section => {
+      this.currentSection = section;
+    });
+
+    this.scrollService.getScrollObservable().subscribe(scrolled => {
+      this.scrolled = scrolled;
+    });
     
   }
 
