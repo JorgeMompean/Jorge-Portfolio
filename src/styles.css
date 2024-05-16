@@ -20,18 +20,15 @@ body {
     max-width: var(--desktop);
     margin: 0 auto;
     padding: 15px;
-    /* background-color: var(--background-color); */
     background: #f7f7f7;
     background-image:
         radial-gradient(50% 30% ellipse at center top, #d8d8d8 0%, rgba(247, 247, 247, 0) 100%),
         radial-gradient(60% 50% ellipse at center bottom, #ebebeb 0%, #f7f7f7 100%);
-
     transition: all 0.5s;
 }
 
 /* Dark-mode */
 html[scheme="dark-mode"] body {
-    /* background-color: var(--background-color-dark); */
     background: #100a1c;
     background-image:
         radial-gradient(50% 30% ellipse at center top, #201e40 0%, rgba(0,0,0,0) 100%),

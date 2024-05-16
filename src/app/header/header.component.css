@@ -16,31 +16,6 @@ header{
             font-weight: bold;
             text-transform: uppercase;
         }
-        @media screen and (min-width:768px) {
-            pointer-events: none;
-            a:first-child{
-                border-top: 3px solid var(--primary-color);
-            }
-            a{
-                pointer-events: all;
-                padding: 0;
-                margin: 0;
-                border-radius: 4px;
-                height: 40px;
-                min-width: 116px;
-                align-content: center;
-                text-align: center;
-                /* background-color: rgba(42, 219, 85, 0.2); */
-            }
-            a:hover{
-                border-top: 3px solid var(--primary-color);
-            }
-        }
-        @media screen and (min-width:992px) {
-            a{
-                min-width: 135px;
-            }
-        }
     }
     nav.open {
         opacity: 1;
@@ -77,11 +52,6 @@ header{
         -o-transition: .5s ease-in-out;
         transition: .5s ease-in-out;
         cursor: pointer;
-    }
-    @media screen and (min-width: 768px) {
-        #nav-icon1 {
-            display: none;
-        }
     }
     #nav-icon1 span {
         display: block;
@@ -133,6 +103,7 @@ header{
     }
 }
 
+/*--- MEDIA QUERIES ---*/
 @media screen and (min-width:768px) {
     header{
         height: 0;
@@ -145,6 +116,32 @@ header{
             margin: 15px 0;
             display: flex;
             justify-content: center;
+            pointer-events: none;
+            a:first-child{
+                border-top: 3px solid var(--primary-color);
+            }
+            a{
+                pointer-events: all;
+                padding: 0;
+                margin: 0;
+                border-radius: 4px;
+                height: 40px;
+                min-width: 116px;
+                align-content: center;
+                text-align: center;
+                /* background-color: rgba(42, 219, 85, 0.2); */
+            }
+            a:hover{
+                border-top: 3px solid var(--primary-color);
+            }
         }
+        #nav-icon1 {
+            display: none;
+        }
+    }
+}
+@media screen and (min-width:992px) {
+    header nav a{
+        min-width: 135px;
     }
 }

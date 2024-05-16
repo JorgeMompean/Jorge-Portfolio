@@ -14,22 +14,12 @@
             display: flex;
         }
     }
-    @media screen and (min-width:992px) {
-        margin-top: 0;
-        .title-sub{
-            margin: 0;
-            left: -80px;
-            h1{
-                font-size: 35px;
-            }
-        }
-    }
 }
-
 section{
     min-height: 500px;
 }
 
+/* SEPARADOR */
 .or-spacer {
     margin: 100px 0;
     .mask { 
@@ -46,7 +36,20 @@ section{
         box-shadow: 0 0 8px var(--primary-color);
     }
 }
-
 .or-spacer:first-child {
     margin: 50px 0 100px 0;
+}
+
+/*--- MEDIA QUERIES ---*/
+@media screen and (min-width:992px) {
+    .home{
+        margin-top: 0;
+        .title-sub{
+            margin: 0;
+            left: -80px;
+            h1{
+                font-size: 35px;
+            }
+        }
+    }
 }
