@@ -22,7 +22,7 @@ router-outlet .dark-language .change-mode {
     display: inline-block;
     width: 50px; /* calc(height * 2) */
     height: 25px; /* height */
-    margin: 0 15px;
+    margin-right: 15px;
     z-index: 2;
     transition: transform 0.17s cubic-bezier(0.26, 0.48, 0.08, 0.9);
 }
