@@ -12,6 +12,7 @@
     }
 }
 
+/*--- MEDIA QUERIES ---*/
 @media screen and (min-width:768px) {
     .about-me-content{
         margin: 0;
