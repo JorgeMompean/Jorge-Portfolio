@@ -1,5 +1,3 @@
-@import './home/home.component.css';
-
 router-outlet {
     position: fixed;
     max-width: 1200px;
@@ -7,136 +5,135 @@ router-outlet {
     height: 60px;
     z-index: 1;
 }
+    router-outlet .dark-language {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+        router-outlet .dark-language .language-switcher,
+        router-outlet .dark-language .change-mode {
+            cursor: pointer;
+            position: relative;
+            display: inline-block;
+            width: 50px; /* calc(height * 2) */
+            height: 25px; /* height */
+            margin-right: 15px;
+            z-index: 2;
+            transition: transform 0.17s cubic-bezier(0.26, 0.48, 0.08, 0.9);
+        }
+            router-outlet .dark-language .language-switcher input,
+            router-outlet .dark-language .change-mode input {
+                opacity: 0;
+                width: 0;
+                height: 0;
+            }
+            router-outlet .dark-language .language-switcher .select-es,
+            router-outlet .dark-language .language-switcher .select-en,
+            router-outlet .dark-language .change-mode .select-light,
+            router-outlet .dark-language .change-mode .select-dark {
+                position: absolute;
+                font-size: 10px; /* height / 2.5 */
+                top: 5px; /* height / 4 - 1.25 */
+                color: var(--white-color);
+            }
+            router-outlet .dark-language .language-switcher .select-es {
+                left: 8px; /* height / 3.5 */
+            }
+            router-outlet .dark-language .language-switcher .select-en {
+                right: 7px; /* height / 4 */
+            }
+            router-outlet .dark-language .change-mode .select-light {
+                left: 5px;
+            }
+            router-outlet .dark-language .change-mode .select-dark {
+                right: 5px;
+            }
+            router-outlet .dark-language .change-mode .select-light,
+            router-outlet .dark-language .change-mode .select-dark {
+                width: 15px;
+                height: 15px;
+            }
+                router-outlet .dark-language .change-mode .select-light svg,
+                router-outlet .dark-language .change-mode .select-dark svg {
+                    filter: invert(1);
+                }
+        router-outlet .dark-language .language-switcher {
+            margin-left: 0;
+            margin-right: 30px;
+        }
+        router-outlet .dark-language .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(42, 219, 85, 0.6);
+            transition: 0.4s;
+        }
+        router-outlet .dark-language .slider:before {
+            position: absolute;
+            content: "";
+            height: 25px; /* height */
+            width: 25px; /* height */
+            left: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7);
+            transition: 0.4s;
+        }
+        router-outlet .dark-language input:checked + .slider {
+            background-color: rgba(42, 219, 85, 0.6);
+        }
+        router-outlet .dark-language input:focus + .slider {
+            box-shadow: none;
+        }
+        router-outlet .dark-language input:checked + .slider:before {
+            transform: translateX(25px); /* height */
+        }
+        router-outlet .dark-language .slider.round {
+            border-radius: 30px;
+        }
+        router-outlet .dark-language .slider.round:before {
+            border-radius: 50%;
+        }
 
-router-outlet .dark-language {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-}
+    /* SEPARADOR */
+    router-outlet .or-spacer {
+        margin: 100px 0;
+        margin: 0;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.5s;
+    }
+        router-outlet .or-spacer .mask { 
+            overflow: hidden; 
+            height: 20px;
+        }
+        router-outlet .or-spacer .mask:after { 
+            content: ''; 
+            display: block; 
+            margin: -25px auto 0;
+            width: 100%; 
+            height: 25px;  
+            border-radius: 125px / 12px;  
+            box-shadow: 0 0 8px var(--primary-color);
+        }
+    router-outlet .or-spacer:first-child {
+        margin: 50px 0 100px 0;
+    }
 
-router-outlet .dark-language .language-switcher,
-router-outlet .dark-language .change-mode {
-    cursor: pointer;
-    position: relative;
-    display: inline-block;
-    width: 50px; /* calc(height * 2) */
-    height: 25px; /* height */
-    margin-right: 15px;
-    z-index: 2;
-    transition: transform 0.17s cubic-bezier(0.26, 0.48, 0.08, 0.9);
-}
-
-router-outlet .dark-language .language-switcher input,
-router-outlet .dark-language .change-mode input {
-    opacity: 0;
-    width: 0;
-    height: 0;
-}
-
-router-outlet .dark-language .language-switcher .select-es,
-router-outlet .dark-language .language-switcher .select-en,
-router-outlet .dark-language .change-mode .select-light,
-router-outlet .dark-language .change-mode .select-dark {
-    position: absolute;
-    font-size: 10px; /* height / 2.5 */
-    top: 5px; /* height / 4 - 1.25 */
-    color: var(--white-color);
-}
-
-router-outlet .dark-language .language-switcher .select-es {
-    left: 8px; /* height / 3.5 */
-}
-
-router-outlet .dark-language .language-switcher .select-en {
-    right: 7px; /* height / 4 */
-}
-
-router-outlet .dark-language .change-mode .select-light {
-    left: 5px;
-}
-
-router-outlet .dark-language .change-mode .select-dark {
-    right: 5px;
-}
-
-router-outlet .dark-language .change-mode .select-light,
-router-outlet .dark-language .change-mode .select-dark {
-    width: 15px;
-    height: 15px;
-}
-
-router-outlet .dark-language .change-mode .select-light svg,
-router-outlet .dark-language .change-mode .select-dark svg {
-    filter: invert(1);
-}
-
-router-outlet .dark-language .language-switcher {
-    margin-left: 0;
-    margin-right: 30px;
-}
-
-router-outlet .dark-language .slider {
-    position: absolute;
-    cursor: pointer;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: rgba(42, 219, 85, 0.6);
-    transition: 0.4s;
-}
-
-router-outlet .dark-language .slider:before {
-    position: absolute;
-    content: "";
-    height: 25px; /* height */
-    width: 25px; /* height */
-    left: 0;
-    bottom: 0;
-    background-color: rgba(0, 0, 0, 0.7);
-    transition: 0.4s;
-}
-
-router-outlet .dark-language input:checked + .slider {
-    background-color: rgba(42, 219, 85, 0.6);
-}
-
-router-outlet .dark-language input:focus + .slider {
-    box-shadow: none;
-}
-
-router-outlet .dark-language input:checked + .slider:before {
-    transform: translateX(25px); /* height */
-}
-
-router-outlet .dark-language .slider.round {
-    border-radius: 30px;
-}
-
-router-outlet .dark-language .slider.round:before {
-    border-radius: 50%;
-}
-
-router-outlet .or-spacer {
-    margin: 0;
-    opacity: 0;
-    visibility: hidden;
-    transition: all 0.5s;
-}
-
-router-outlet.scrolled {
-    backdrop-filter: blur(2px);
-}
-
-router-outlet.scrolled .dark-language {
-    backdrop-filter: blur(2px);
-}
-
-router-outlet.scrolled .or-spacer {
-    opacity: 1;
-    visibility: visible;
-}
+    /* PROPIEDADES CON SCROLL */    
+    router-outlet.scrolled {
+        backdrop-filter: blur(2px);
+    }
+        router-outlet.scrolled .dark-language {
+            backdrop-filter: blur(2px);
+        }
+        router-outlet.scrolled .or-spacer {
+            opacity: 1;
+            visibility: visible;
+        }
 
 /*--- MEDIA QUERIES ---*/
 @media screen and (max-width: 767px) {
@@ -180,7 +177,8 @@ router-outlet.scrolled .or-spacer {
         right: 5px;
     }
 
-    router-outlet .dark-language .change-mode .slider:before {
+    router-outlet .dark-language .change-mode .slider:before,
+    router-outlet .dark-language .language-switcher .slider:before {
         height: 28px; /* height */
         width: 28px; /* height */
     }

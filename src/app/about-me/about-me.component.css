@@ -1,19 +1,16 @@
 .about-me-content {
     display: flex;
 }
-
-.about-me-content .about-me-text {
-    margin: 0 15px;
-}
-
-.about-me-content .about-me-text h2 {
-    text-align: center;
-}
-
-.about-me-content .about-me-text p {
-    margin-bottom: 15px;
-    font-size: 15px;
-}
+    .about-me-content .about-me-text {
+        margin: 0 15px;
+    }
+        .about-me-content .about-me-text h2 {
+            text-align: center;
+        }
+        .about-me-content .about-me-text p {
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
 
 /*--- MEDIA QUERIES ---*/
 @media screen and (min-width: 768px) {
@@ -22,14 +19,12 @@
         display: flex;
         justify-content: flex-start;
     }
-
-    .about-me-content .about-me-text {
-        max-width: 870px;
-        padding-right: 20px;
-        text-align: start;
-    }
-
-    .about-me-content .about-me-text h2 {
-        text-align: start;
-    }
+        .about-me-content .about-me-text {
+            max-width: 870px;
+            padding-right: 20px;
+            text-align: start;
+        }
+            .about-me-content .about-me-text h2 {
+                text-align: start;
+            }
 }
