@@ -89,7 +89,7 @@ router-outlet {
             box-shadow: none;
         }
         router-outlet .dark-language input:checked + .slider:before {
-            transform: translateX(25px); /* height */
+            transform: translateX(28px); /* height */
         }
         router-outlet .dark-language .slider.round {
             border-radius: 30px;

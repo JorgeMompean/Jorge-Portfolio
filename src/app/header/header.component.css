@@ -107,6 +107,7 @@ header {
             header nav a {
                 pointer-events: all;
                 padding: 0;
+                padding-top: 8px;
                 margin: 0;
                 border-radius: 4px;
                 height: 40px;

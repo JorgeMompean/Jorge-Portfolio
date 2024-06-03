@@ -26,9 +26,47 @@
             width: 150px;
             border-radius: 80px;
         }
+
+.button-back-top {
+    display: inline-block;
+    background-color: var(--primary-color);
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    border-radius: 4px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    transition: background-color .3s, 
+        opacity .5s, visibility .5s;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+}
+    .button-back-top::after {
+        content: "";
+        background-image: url('../../assets/images/arrow.png');
+        background-size: 32px;
+        background-repeat: no-repeat;
+        background-position-x: center;
+        background-position-y: center;
+        display: flex;
+        width: 50px;
+        height: 50px;
+        rotate: -90deg;
+    }
+    .button-back-top:active {
+        cursor: pointer;
+        background-color: #333;
+    }
+    .button-back-top.show {
+        opacity: 1;
+        visibility: visible;
+    }
         
 section {
     min-height: 500px;
+    padding-top: 60px;
 }
 
 /*--- MEDIA QUERIES ---*/
@@ -46,4 +84,11 @@ section {
         .home .title-sub p {
             font-size: 16px;
         }
+    section{
+        padding-top: 100px;
+    }
+    .button-back-top:hover, .button-back-top:active {
+        cursor: pointer;
+        background-color: #333;
+    }
 }

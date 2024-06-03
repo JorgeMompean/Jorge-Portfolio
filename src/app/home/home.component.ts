@@ -23,6 +23,20 @@ export class HomeComponent implements OnInit {
         meterClaseScroll?.classList.remove('scrolled');
       }
     });
-  }
 
+    /* BUTTON BACK TO TOP */
+    const btn = document.getElementById('button-back-top') as HTMLElement;
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        btn.classList.add('show');
+      } else {
+        btn.classList.remove('show');
+      }
+    });
+    btn.addEventListener('click', (e: Event) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 }
