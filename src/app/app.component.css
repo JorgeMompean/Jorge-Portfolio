@@ -16,7 +16,7 @@ router-outlet {
             cursor: pointer;
             position: relative;
             display: inline-block;
-            width: 50px; /* calc(height * 2) */
+            width: 49px; /* calc(height * 2) */
             height: 25px; /* height */
             margin-right: 15px;
             z-index: 2;
@@ -89,7 +89,7 @@ router-outlet {
             box-shadow: none;
         }
         router-outlet .dark-language input:checked + .slider:before {
-            transform: translateX(28px); /* height */
+            transform: translateX(24px); /* height */
         }
         router-outlet .dark-language .slider.round {
             border-radius: 30px;
