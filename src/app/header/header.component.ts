@@ -59,6 +59,30 @@ export class HeaderComponent implements OnInit {
       this.scrolled = scrolled;
     });
     
+
+    this.addSmoothScroll();
+  }
+
+  addSmoothScroll() {
+    const links = document.querySelectorAll('a[href^="#"]');
+    
+    links.forEach(link => {
+      link.addEventListener('click', (e: Event) => {
+        e.preventDefault();
+        
+        const targetId = (link as HTMLAnchorElement).getAttribute('href');
+        
+        if (targetId) {
+          const targetElement = document.getElementById(targetId.substring(1));
+          if (targetElement) {
+            window.scrollTo({
+              top: targetElement.offsetTop,
+              behavior: 'smooth'
+            });
+          }
+        }
+      });
+    });
   }
 
 }
