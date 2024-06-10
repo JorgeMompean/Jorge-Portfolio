@@ -44,6 +44,19 @@ html[scheme="dark-mode"] body {
     #nav-icon1 span {
         background: var(--primary-color);
     }
+    /* HOME */
+    .home .contact-linkedin svg{
+        filter: invert(0)!important;
+    }
+    .home .contact-linkedin a:hover, 
+    .home .contact-linkedin a:active, 
+    .home .contact-linkedin a:focus {
+        box-shadow: 0 2px 13px rgba(255, 255, 255, 0.6)!important;
+    }
+    /* ABOUT-ME */
+    .about-me svg{
+        filter: invert(0)!important;
+    }
 }
 
 h1,

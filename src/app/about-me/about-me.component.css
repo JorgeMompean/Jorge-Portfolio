@@ -4,13 +4,22 @@
     .about-me-content .about-me-text {
         margin: 0 15px;
     }
-        .about-me-content .about-me-text h2 {
-            text-align: center;
+        .about-me-content .about-me-text .title {
+            display: flex;
+            align-items: center;
         }
-        .about-me-content .about-me-text p {
-            margin-bottom: 15px;
-            font-size: 15px;
-        }
+            .about-me-content .about-me-text svg {
+                filter: invert(1);
+                transition: all 0.5s; 
+            }
+            .about-me-content .about-me-text h2 {
+                text-align: center;
+                margin-left: 10px;
+            }
+            .about-me-content .about-me-text p {
+                margin-bottom: 15px;
+                font-size: 15px;
+            }
 
 /*--- MEDIA QUERIES ---*/
 @media screen and (min-width: 768px) {
