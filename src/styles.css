@@ -42,7 +42,7 @@ html[scheme="dark-mode"] body {
         background-color: rgba(26, 26, 26, 0.5);
     }
     #nav-icon1 span {
-        background: var(--primary-color);
+        background: var(--primary-color)!important;
     }
     /* HOME */
     .home .contact-linkedin svg{
@@ -53,7 +53,11 @@ html[scheme="dark-mode"] body {
     .home .contact-linkedin a:focus {
         box-shadow: 0 2px 13px rgba(255, 255, 255, 0.6)!important;
     }
+    .button-to-next {
+        filter: invert(0)!important;
+    }
     /* ABOUT-ME */
+    .resume svg, 
     .about-me svg{
         filter: invert(0)!important;
     }

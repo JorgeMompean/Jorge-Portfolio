@@ -89,7 +89,7 @@ router-outlet {
             box-shadow: none;
         }
         router-outlet .dark-language input:checked + .slider:before {
-            transform: translateX(28px); /* height */
+            transform: translateX(24px); /* height */
         }
         router-outlet .dark-language .slider.round {
             border-radius: 30px;
@@ -183,7 +183,8 @@ router-outlet {
         width: 28px; /* height */
     }
 
-    router-outlet .dark-language .change-mode input:checked + .slider:before {
+    router-outlet .dark-language .change-mode input:checked + .slider:before,
+    router-outlet .dark-language .language-switcher input:checked + .slider:before {
         transform: translateX(28px); /* height */
     }
 
@@ -213,9 +214,5 @@ router-outlet {
     router-outlet .dark-language .change-mode .slider:before {
         height: 28px; /* height */
         width: 28px; /* height */
-    }
-
-    router-outlet .dark-language .change-mode input:checked + .slider:before {
-        transform: translateX(28px); /* height */
     }
 }
