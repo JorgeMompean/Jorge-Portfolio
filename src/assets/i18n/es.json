@@ -7,5 +7,6 @@
     "sub-title": "Ingeniero Multimedia y <span class='negrita'>programador web front-end</span> con más de <span class='negrita'>2 años de experiencia profesional</span> en el <span class='negrita'>desarrollo</span> y <span class='negrita'>creación</span> de <span class='negrita'>aplicaciones web móviles.</span>",
     "aboutMe-text-1": "Estudié Ingeniería Multimedia en la <span class='negrita'>Universidad de Alicante (España)</span>, lo cual me otorgó todos los conocimientos para emprender mi viaje al desarrollo web. Poseo actualmente competencia en diversas tecnologías como <span class='negrita'>HTML</span>, <span class='negrita'>CSS</span>, <span class='negrita'>Sass</span>, <span class='negrita'>JavaScript</span>, <span class='negrita'>TypeScript</span>, en algún framework como <span class='negrita'>Angular</span> y en gestores de contenido como <span class='negrita'>Drupal</span> y <span class='negrita'>Wordpress</span>.",
     "aboutMe-text-2": "Me considero un <span class='negrita'>profesional altamente motivado y orientado a los detalles</span>, comprometido con estar al tanto de las últimas tendencias y mejores prácticas del sector. <span class='negrita'>Busco constantemente nuevos desafíos y oportunidades para expandir mis habilidades y conocimientos.</span>",
-    "button-contact": "¡Contáctame!"
+    "button-contact": "¡Contáctame!",
+    "url-cv": "../../assets/docs/CV_JORGE_MOMPEAN_CABEZAS_ESP.pdf"
 }
