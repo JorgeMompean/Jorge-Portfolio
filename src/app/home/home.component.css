@@ -14,24 +14,24 @@
             margin: 0;
             padding: 15px 0;
             display: flex;
+            justify-content: center;
         }
         .home .title-sub p {
             font-size: 15px;
+            letter-spacing: 0.7px;
+            padding: 15px 0;
         }
-    .home .image {
-        position: absolute;
-        z-index: -1;
-    }
         .home .image img{
             width: 150px;
             border-radius: 80px;
-            filter: drop-shadow(0 0 10px rgba(0, 0, 0, .8));
+            /* filter: drop-shadow(0 0 10px rgba(0, 0, 0, .8)); */
         }
     .home .contact-linkedin {
         display: flex;
+        justify-content: center;
         max-width: 600px;
         width: 100%;
-        padding-top: 14px;
+        padding-top: 15px;
     }
     .home .contact-linkedin > div {
         margin-left: 15px;
@@ -45,7 +45,6 @@
             padding: 2px 10px;
             margin: 0;
             position: relative;
-            /* background-color: rgba(42, 219, 85, 0.6);  */
             border-radius: 500px;
             overflow: hidden;
             color: black;
@@ -56,19 +55,12 @@
                 z-index: 10;
                 transition: color 0.4s;
             }
-            /* .home .contact-linkedin a:hover span {
-                color: black;
-            } */
             .home .contact-linkedin a svg {
                 filter: invert(1);
                 transition: all 0.4s;
                 width: 26px;
                 margin-right: 5px;
             }
-            /* .home .contact-linkedin a:hover svg {
-                filter: invert(1);
-                transition: all 0.4s;
-            } */
             .home .contact-linkedin a::before,
             .home .contact-linkedin a::after {
                 position: absolute;
@@ -138,13 +130,17 @@ section {
 }
 
 /*--- MEDIA QUERIES ---*/
+@media screen and (min-width: 768px) {
+    .home .contact-linkedin > div:nth-child(1) {
+        margin-left: 0;
+    }
+}
 @media screen and (min-width: 992px) {
     .home {
         margin-top: 0;
     }
     .home .title-sub {
         margin: 0;
-        left: -80px;
     }
         .home .title-sub h1 {
             font-size: 35px;
@@ -152,12 +148,8 @@ section {
         .home .title-sub p {
             font-size: 16px;
         }
-    .home .contact-linkedin {
-        left: -80px;
-    }
     .home .contact-linkedin > div {
         padding-right: 14px;
-        margin-left: 0;
     }
     section{
         padding-top: 100px;

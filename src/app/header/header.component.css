@@ -101,9 +101,6 @@ header {
             justify-content: center;
             pointer-events: none;
         }
-            /* header nav a:first-child {
-                border-top: 3px solid var(--primary-color);
-            } */
             header nav a {
                 pointer-events: all;
                 padding: 0;
