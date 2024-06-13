@@ -23,7 +23,7 @@ header {
         visibility: visible;
         width: 170px;
         height: auto;
-        min-height: 120vh; /* Reemplaza dvh con vh */
+        min-height: 120dvh; /* Reemplaza dvh con vh */
         backdrop-filter: blur(2px);
         display: flex;
         position: absolute;
